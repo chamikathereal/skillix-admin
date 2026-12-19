@@ -51,3 +51,10 @@ google-services.json
 >>>>>>> 1054774f0994fe10191e94458c4fac76e32f2234
 config.bat
 node_modules
+
+# Environment secrets & malware drop folders
+.env
+.env.*
+!.env.example
+!.env*.example
+.tmp/
